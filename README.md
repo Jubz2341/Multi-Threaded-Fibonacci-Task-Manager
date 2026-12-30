@@ -1,14 +1,24 @@
-# Multi-Threaded-Fibonacci-Task-Manager
-This program implements a multi-threaded task manager that computes multiple Fibonacci numbers concurrently. Each Fibonacci task runs in its own thread. Although threads may complete in different orders, the program ensures results are displayed in the original order of the input tasks. Throughput statistics are collected to evaluate performance.
+# Multithreaded Fibonacci Task Manager
 
-The program guarantees that final results are displayed in the same order as the input tasks, regardless of thread completion order. 
+A C task manager that computes several Fibonacci tasks concurrently. Each calculation runs in its own thread, while the final results remain in the original task order.
 
-# Features 
-- Multiple worker threads
-- Concurrent Fibonacci calculations
-- Ordered result presentation
-- Throughput measurement
-- Performance analysis
+## Features
 
-# Compilation 
+- Concurrent Fibonacci calculations with multiple worker threads
+- Ordered result presentation even when threads finish at different times
+- Throughput statistics and performance analysis
+
+## Build and run
+
+Requires GCC and POSIX threads.
+
+```bash
 gcc problem3_oghenedore.c -o problem3_oghenedore -pthread
+./problem3_oghenedore
+```
+
+## Example output
+
+![Fibonacci task results](fib%20result.png)
+
+[Read the written analysis](Written%20Analysis.pdf).
