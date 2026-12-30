@@ -22,3 +22,10 @@ gcc problem3_oghenedore.c -o problem3_oghenedore -pthread
 ![Fibonacci task results](fib%20result.png)
 
 [Read the written analysis](Written%20Analysis.pdf).
+
+
+## Demo screenshot
+
+Ten Fibonacci tasks, completion time and throughput.
+
+![Multi Threaded Fibonacci Task Manager demo output](06-Multi-Threaded-Fibonacci-Task-Manager.webp)
